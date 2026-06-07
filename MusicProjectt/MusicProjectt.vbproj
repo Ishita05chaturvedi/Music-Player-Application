@@ -1,0 +1,334 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A446C7F1-9CD9-4FF8-BCE8-0DAFE1F57F42}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>MusicProjectt.My.MyApplication</StartupObject>
+    <RootNamespace>MusicProjectt</RootNamespace>
+    <AssemblyName>MusicProjectt</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>MusicProjectt.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>MusicProjectt.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="My Project\ABlack.Designer.vb">
+      <DependentUpon>ABlack.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ABlack.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\About.Designer.vb">
+      <DependentUpon>About.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\About.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\ABts.Designer.vb">
+      <DependentUpon>ABts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ABts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\ACategories.Designer.vb">
+      <DependentUpon>ACategories.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ACategories.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\ALogin.Designer.vb">
+      <DependentUpon>ALogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ALogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\ASelena.Designer.vb">
+      <DependentUpon>ASelena.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ASelena.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\ATaylor.Designer.vb">
+      <DependentUpon>ATaylor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ATaylor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AWelcome.Designer.vb">
+      <DependentUpon>AWelcome.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\AWelcome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Feedback.Designer.vb">
+      <DependentUpon>Feedback.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Feedback.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Intro.Designer.vb">
+      <DependentUpon>Intro.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Intro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Regsiter.Designer.vb">
+      <DependentUpon>Regsiter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Regsiter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\UBlack.Designer.vb">
+      <DependentUpon>UBlack.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\UBlack.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\UBts.Designer.vb">
+      <DependentUpon>UBts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\UBts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\UCategories.Designer.vb">
+      <DependentUpon>UCategories.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\UCategories.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\ULogin.Designer.vb">
+      <DependentUpon>ULogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\ULogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\USelena.Designer.vb">
+      <DependentUpon>USelena.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\USelena.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\UTaylorvb.Designer.vb">
+      <DependentUpon>UTaylorvb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\UTaylorvb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\UWelcome.Designer.vb">
+      <DependentUpon>UWelcome.vb</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\UWelcome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Welcome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Welcome.Designer.vb">
+      <DependentUpon>Welcome.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\ABlack.resx">
+      <DependentUpon>ABlack.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\ABts.resx">
+      <DependentUpon>ABts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\ACategories.resx">
+      <DependentUpon>ACategories.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\ALogin.resx">
+      <DependentUpon>ALogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\ASelena.resx">
+      <DependentUpon>ASelena.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\ATaylor.resx">
+      <DependentUpon>ATaylor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\AWelcome.resx">
+      <DependentUpon>AWelcome.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Intro.resx">
+      <DependentUpon>Intro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Regsiter.resx">
+      <DependentUpon>Regsiter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\UBlack.resx">
+      <DependentUpon>UBlack.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\UBts.resx">
+      <DependentUpon>UBts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\UCategories.resx">
+      <DependentUpon>UCategories.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\ULogin.resx">
+      <DependentUpon>ULogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\USelena.resx">
+      <DependentUpon>USelena.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\UTaylorvb.resx">
+      <DependentUpon>UTaylorvb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\UWelcome.resx">
+      <DependentUpon>UWelcome.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Welcome.resx">
+      <DependentUpon>Welcome.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4.6BX69dy4s.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG3 %282%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG3 %281%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4 %286%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG3 %283%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4 %282%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG1 %285%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4.GggCaH82gU15MzKA.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG2 %281%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4.GggCaH82gU15MzKA1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG1 %282%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG3 %285%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG1 %283%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4 %283%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG1 %284%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIG4 %285%29.jpeg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
